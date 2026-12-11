@@ -1,0 +1,14 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Uploaded documents & local vector index
+temp_uploads/
+faiss_index/
+
+# Environment variables
+.env
